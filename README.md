@@ -30,7 +30,7 @@
 
 <p>
   ✨ Hi, I'm <strong>Carson</strong> — an AI enthusiast from China<br/>
-  🏫 MSc student in <strong>Industrial Management and Innovation (IMT)</strong> @ <strong>KTH Royal Institute of Technology</strong><br/>
+  🏫 MSc student in <strong>Interactive Media Technology (IMT)</strong> @ <strong>KTH Royal Institute of Technology</strong><br/>
   🤖 Passionate about <strong>Machine Learning</strong>, <strong>LLMs</strong> & <strong>AI applications</strong><br/>
   📖 Currently exploring the frontiers of <strong>deep learning</strong> and <strong>NLP</strong><br/>
   🌱 Believer in technology as a force for good<br/>
