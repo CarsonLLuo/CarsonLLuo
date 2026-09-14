@@ -30,7 +30,7 @@
 
 <p>
   ✨ Hi, I'm <strong>Carson</strong> — an AI enthusiast from China<br/>
-  🏫 Research Intern @ <strong>Tsinghua University MAIC</strong> — AI4Education, Quantitative data analysis<br/>
+  🏫 MSc student in <strong>Industrial Management and Innovation (IMT)</strong> @ <strong>KTH Royal Institute of Technology</strong><br/>
   🤖 Passionate about <strong>Machine Learning</strong>, <strong>LLMs</strong> & <strong>AI applications</strong><br/>
   📖 Currently exploring the frontiers of <strong>deep learning</strong> and <strong>NLP</strong><br/>
   🌱 Believer in technology as a force for good<br/>
@@ -93,9 +93,9 @@
 <h3>🚀 Currently Exploring</h3>
 
 <p>
-  <img src="https://img.shields.io/badge/LLM-GPT%20%7C%20LLaMA%20%7C%20Transformers-blue?style=flat-square" /><br/>
-  <img src="https://img.shields.io/badge/Fine--Tuning-LoRA%20%7C%20QLoRA%20%7C%20P--Tuning-blueviolet?style=flat-square" /><br/>
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-CoT%20%7C%20RAG%20%7C%20System%20Prompts-green?style=flat-square" />
+  <img src="https://img.shields.io/badge/Harness%20Engineering-Agent%20Tooling%20%7C%20Eval%20Harnesses-blue?style=flat-square" /><br/>
+  <img src="https://img.shields.io/badge/Human--Computer%20Interaction-Interaction%20Design%20%7C%20Usability-blueviolet?style=flat-square" /><br/>
+  <img src="https://img.shields.io/badge/Human--Centered%20AI-Trust%20%7C%20Alignment%20%7C%20UX-green?style=flat-square" />
 </p>
 
 ---
