@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="880" height="260" role="img" aria-label="Carson Luo">
+  <style>
+    .pen { fill: none; stroke: #1E1C1A; stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round;
+           stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: write 3.2s ease-in-out .3s forwards; }
+    .swoosh { fill: none; stroke: #D9573B; stroke-width: 2.4; stroke-linecap: round;
+              stroke-dasharray: 340; stroke-dashoffset: 340; animation: write 1s ease-out 3.3s forwards; }
+    @keyframes write { to { stroke-dashoffset: 0; } }
+    .note { font: 400 16px 'Courier New', Courier, monospace; fill: #6B645A; }
+    .small { font: 13px Georgia, serif; fill: #6B645A; }
+  </style>
+  <rect width="880" height="260" fill="#FAF7F1"/>
+  <g transform="translate(20 -10) scale(1.35)">
+    <path class="pen" d="M 150 90 C 130 70, 85 80, 85 125 C 85 165, 130 165, 150 140 C 160 125, 170 115, 180 118 C 165 112, 150 135, 160 148 C 170 158, 182 140, 185 120 C 183 135, 185 150, 195 148 C 200 140, 205 125, 210 120 C 212 128, 218 125, 225 122 C 222 132, 224 145, 232 148 C 240 140, 250 125, 248 118 C 240 125, 255 135, 255 142 C 255 152, 238 152, 240 145 C 250 150, 260 148, 268 140 C 272 125, 285 115, 292 125 C 298 135, 290 150, 280 148 C 270 145, 272 125, 288 122 C 295 122, 298 125, 302 128 C 306 140, 308 145, 310 148 C 312 135, 318 118, 330 120 C 338 122, 334 140, 340 148 C 345 150, 355 145, 380 132"/>
+    <path class="swoosh" d="M 95 178 C 180 168, 300 166, 420 172"/>
+  </g>
+  <text x="600" y="120" class="note">Chengdu → Stockholm.</text>
+  <text x="600" y="146" class="note">Making AI a bit easier</text>
+  <text x="600" y="170" class="note">to see through.</text>
+</svg>
