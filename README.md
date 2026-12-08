@@ -3,8 +3,7 @@
 > **"这是好事啊。"**  
 > *"Ten out of ten AI agents are black boxes — or even nine. I build the seams."*
 
-Originally from **Chengdu**, currently in **Stockholm** doing an MSc in **Interactive Media Technology @ KTH** (是学生).  
-Most of my time goes into **LLM agents** and **human–computer interaction** — making AI fit how people actually work, instead of locking everything behind a black box.
+Originally from **Chengdu**, currently in **Stockholm** doing an MSc in **Interactive Media Technology @ KTH** (是学生).
 
 一个 Agent 跑十步，甚至有九步你都不知道它在干嘛。
 
@@ -27,13 +26,7 @@ Most of my time goes into **LLM agents** and **human–computer interaction** �
 
 ### Status
 
-```text
-location : Chengdu -> Stockholm (KTH)
-stack    : Python · TypeScript · Swift · React · PyTorch · vLLM · Claude API
-focus    : Harness Engineering · Seamful Design · Human-Centered AI
-seed     : 114514 / 1919810
-mantra   : 多出去走走，看看真实的世界；修不好 bug 也是好事啊
-```
+<img src="assets/terminal.svg" alt="carson@stockholm terminal status with naiwa" width="100%" />
 
 <details>
 <summary>关于我的十个事实（甚至有九个是真的）</summary>
