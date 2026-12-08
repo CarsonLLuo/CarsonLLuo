@@ -1,57 +1,53 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-dark.svg" alt="Carson Luo — HCI × LLM Agents" width="100%" />
-</picture>
+# Carson Luo
 
-<br/>
+> **"这是好事啊。"**  
+> *"Ten out of ten AI agents are black boxes — or even nine. I build the seams."*
 
-I'm from Chengdu and now study Interactive Media Technology at KTH in Stockholm.  
-Lately I mostly build things with LLM agents, and keep wondering why using them still feels so opaque.
+Originally from **Chengdu**, currently in **Stockholm** doing an MSc in **Interactive Media Technology @ KTH** (是学生).  
+Most of my time goes into **LLM agents** and **human–computer interaction** — making AI fit how people actually work, instead of locking everything behind a black box.
 
----
-
-### Selected Work
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/CarsonLLuo/seam-harness"><strong>Seam</strong></a> &nbsp;<code>TypeScript</code><br/><br/>
-      An agent harness that shows you what the agent is doing and why, so you can tell when to step in. Based on the HCI idea of <em>seamful design</em>.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/CarsonLLuo/Claude-Code-Touch-Bar-Companion"><strong>Claude Code Touch Bar Companion</strong></a> &nbsp;<code>Swift</code><br/><br/>
-      Approve or deny Claude Code's permission requests from the Touch Bar. I finally found a use for it.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/CallMeSaltyF1sh/aria-dev-workspace"><strong>Aria Workspace</strong></a> &nbsp;<code>Team · Multimodal</code><br/><br/>
-      Our team's tool for watching Project Aria recordings, annotating them on a timeline, and having a VLM label the phases.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/CarsonLLuo/self-hosted-vlm-skill"><strong>self-hosted-vlm-skill</strong></a> &nbsp;<code>vLLM · Skill</code><br/><br/>
-      A Claude Code skill that sets up a vision-language model on your own server with vLLM and connects to it over SSH.
-    </td>
-  </tr>
-</table>
+一个 Agent 跑十步，甚至有九步你都不知道它在干嘛。
 
 ---
 
-### Stack & Focus
+### Things I've Built
 
-| Area | Tools & Topics |
-| :--- | :--- |
-| **Core** | `Python` · `TypeScript` · `Swift` · `React` |
-| **AI & Agents** | `Agent Harnesses` · `Claude API` · `vLLM` · `PyTorch` · `VLMs` |
-| **Research** | `Seamful Design` · `Human-Centered AI` · `Human-in-the-Loop UX` |
+- **[Seam](https://github.com/CarsonLLuo/seam-harness)** `TypeScript`  
+  A human-centered, explainable agent harness grounded in *seamful design* — showing ordinary users what an agent is doing, why, and where to step in.
+- **[Claude Code Touch Bar Companion](https://github.com/CarsonLLuo/Claude-Code-Touch-Bar-Companion)** `Swift`  
+  Turns the MacBook Pro Touch Bar into a physical permission console for Claude Code — approve, deny, or inspect without leaving your keyboard.
+- **[Aria Workspace](https://github.com/CallMeSaltyF1sh/aria-dev-workspace)** `Team · Multimodal`  
+  A research workspace for Project Aria egocentric recordings, with synchronized playback, timeline annotation, and VLM-based phase labelling.
+- **[self-hosted-vlm-skill](https://github.com/CarsonLLuo/self-hosted-vlm-skill)** `vLLM · Skill`  
+  A Claude Code skill that deploys a vision-language model with vLLM on your own server and connects to it over SSH.
+- **[agi-in-114-lines](https://www.youtube.com/watch?v=dQw4w9WgXcQ)** `Top Secret`  
+  Unreleased autonomous agent that solves alignment and HCI once and for all. *(watch live demo)*
 
 ---
 
-<p align="center">
-  <a href="https://x.com/carsonluo2003"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-181717?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a>
-  &nbsp;
-  <a href="https://space.bilibili.com/13818426"><img src="https://img.shields.io/badge/Bilibili-181717?style=flat-square&logo=bilibili&logoColor=00A1D6" alt="Bilibili" /></a>
-  &nbsp;
-  <a href="mailto:carsonluo2233@outlook.com"><img src="https://img.shields.io/badge/Email-181717?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
-</p>
+### Status
+
+```text
+location : Chengdu -> Stockholm (KTH)
+stack    : Python · TypeScript · Swift · React · PyTorch · vLLM · Claude API
+focus    : Harness Engineering · Seamful Design · Human-Centered AI
+seed     : 114514 / 1919810
+mantra   : 多出去走走，看看真实的世界；修不好 bug 也是好事啊
+```
+
+<details>
+<summary>关于我的十个事实（甚至有九个是真的）</summary>
+
+1. 头像很臭，不要深究，问就是 114514。
+2. 写十个项目，甚至有九个是为了解决自己写代码时的血压问题。
+3. AI 天天在后台自己瞎跑，咱也不知道它在干啥，那咋办嘛——给它装个接缝吧。
+4. 遇到离谱的 bug 别硬刚，多出去走走，看看真实的世界。回来虽然还是修不好，但**这是好事啊**。
+5. 看到这里说明你真的很有耐心，点开上面那个 `agi-in-114-lines` 看看吧，绝对不亏。
+
+</details>
+
+---
+
+### Say Hi
+
+[X / Twitter](https://x.com/carsonluo2003) · [Bilibili](https://space.bilibili.com/13818426) · [Email](mailto:carsonluo2233@outlook.com)
