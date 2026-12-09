@@ -1,17 +1,15 @@
 # Carson Luo
 
-> **"这是好事啊。"**  
+> **"一个 Agent 跑十步，甚至有九步你都不知道它在干嘛，但这是好事啊。"**  
 
 Originally from **Chengdu**, currently in **Stockholm** doing an MSc in **Interactive Media Technology @ KTH** (是学生).
 
-一个 Agent 跑十步，甚至有九步你都不知道它在干嘛。
+
 
 ---
 
 ### Things I've Built
 
-- **[Seam](https://github.com/CarsonLLuo/seam-harness)** `TypeScript`  
-  A human-centered, explainable agent harness grounded in *seamful design* — showing ordinary users what an agent is doing, why, and where to step in.
 - **[Claude Code Touch Bar Companion](https://github.com/CarsonLLuo/Claude-Code-Touch-Bar-Companion)** `Swift`  
   Turns the MacBook Pro Touch Bar into a physical permission console for Claude Code — approve, deny, or inspect without leaving your keyboard.
 - **[Aria Workspace](https://github.com/CallMeSaltyF1sh/aria-dev-workspace)** `Team · Multimodal`  
@@ -30,10 +28,10 @@ Originally from **Chengdu**, currently in **Stockholm** doing an MSc in **Intera
 <details>
 <summary>关于我的十个事实（甚至有九个是真的）</summary>
 
-1. 头像很臭，不要深究，问就是 114514。
+1. 头像很臭。
 2. 写十个项目，甚至有九个是为了解决自己写代码时的血压问题。
 3. AI 天天在后台自己瞎跑，咱也不知道它在干啥，那咋办嘛——给它装个接缝吧。
-4. 遇到离谱的 bug 别硬刚，多出去走走，看看真实的世界。回来虽然还是修不好，但**这是好事啊**。
+4. 阿森纳是冠军（有人懂吗？）/勒克莱尔。
 5. 看到这里说明你真的很有耐心，点开上面那个 `agi-in-114-lines` 看看吧，绝对不亏。
 
 </details>
