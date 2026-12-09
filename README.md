@@ -1,7 +1,6 @@
 # Carson Luo
 
 > **"这是好事啊。"**  
-> *"Ten out of ten AI agents are black boxes — or even nine. I build the seams."*
 
 Originally from **Chengdu**, currently in **Stockholm** doing an MSc in **Interactive Media Technology @ KTH** (是学生).
 
